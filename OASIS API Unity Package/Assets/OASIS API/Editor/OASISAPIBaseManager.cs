@@ -100,7 +100,7 @@ namespace OASISAPI.Editor
             EditorGUILayout.EndHorizontal();
             EditorGUILayout.BeginHorizontal();
             if (GUILayout.Button("Discord", GUILayout.Width(150)))
-                Application.OpenURL("https://discord.gg/WQxaNQUTxv");
+                Application.OpenURL("https://discord.gg/q9gMKU6");
             if (GUILayout.Button("GitHub", GUILayout.Width(150)))
                 Application.OpenURL("https://github.com/NextGenSoftwareUK/Our-World-OASIS-API-HoloNET-HoloUnity-And-.NET-HDK");
             if (GUILayout.Button("Swagger", GUILayout.Width(150)))
